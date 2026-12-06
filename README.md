@@ -12,7 +12,7 @@ Aqui ficam só as versões prontas do jogo (o código fica em outro lugar).
 
 ## As versões
 - **Estável:** a versão já testada. Agora: versão 0.1.0
-- **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: ainda não publicada
+- **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: versão 0.2.0-teste.1
 
 Versões diferentes não jogam juntas: todo mundo na sala precisa estar na mesma.
 
