@@ -1,0 +1,375 @@
+{
+  "formato": 1,
+  "numero": 7,
+  "versao": "0.2.0-teste.2",
+  "canal": "teste",
+  "data": "2026-12-07",
+  "novidades": "Tudo da Teste anterior, mais: contas! Entre com usuário e senha ou com Google (ou jogue como convidado). Perfil com ícone, amigos (quem está online, Esc > Chamar amigos para a sala), 13 conquistas com aviso na tela, estatísticas e juntar contas. Na sala, cada um aparece com o apelido da conta.",
+  "jogo": {
+    "exe": "Dreadblock.exe",
+    "arquivos": [
+      {
+        "caminho": "Dreadblock.exe",
+        "sha256": "e2904b2a4d001dd73177cc30939e4114953cdf14c16d0134c4909783b7b625af",
+        "tamanho": 5101157,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.2/e2904b2a4d001dd73177cc30939e4114953cdf14c16d0134c4909783b7b625af.z",
+        "tamanhoBaixado": 2040717
+      },
+      {
+        "caminho": "DreadblockServer.exe",
+        "sha256": "fa6fc1a3b277f03f0a83ddf61f417803df708204d05d6c10ae6a9c1ae511ca7b",
+        "tamanho": 349856,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.2/fa6fc1a3b277f03f0a83ddf61f417803df708204d05d6c10ae6a9c1ae511ca7b.z",
+        "tamanhoBaixado": 120106
+      },
+      {
+        "caminho": "Qt6Core.dll",
+        "sha256": "06d84a2e85bda1a651c65f7d159b63bee2458a8b50274da52b70c9e3e9188e97",
+        "tamanho": 6986928,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/06d84a2e85bda1a651c65f7d159b63bee2458a8b50274da52b70c9e3e9188e97.z",
+        "tamanhoBaixado": 2823517
+      },
+      {
+        "caminho": "Qt6Gui.dll",
+        "sha256": "ef458a379a4b588fd6042a3bcc7d0b9631352745600ae933a7faec4c851b16bb",
+        "tamanho": 11041960,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/ef458a379a4b588fd6042a3bcc7d0b9631352745600ae933a7faec4c851b16bb.z",
+        "tamanhoBaixado": 4750723
+      },
+      {
+        "caminho": "Qt6Multimedia.dll",
+        "sha256": "29c4d08d77be58831a1e975d45cec67354bee1c9c79aeaeca9ee819dabdf8a10",
+        "tamanho": 1019560,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/29c4d08d77be58831a1e975d45cec67354bee1c9c79aeaeca9ee819dabdf8a10.z",
+        "tamanhoBaixado": 445931
+      },
+      {
+        "caminho": "Qt6Network.dll",
+        "sha256": "3158e8979ce542c84a61257cfe03983144241ab4d11d8099c08db7ecf5cf8b83",
+        "tamanho": 2012840,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/3158e8979ce542c84a61257cfe03983144241ab4d11d8099c08db7ecf5cf8b83.z",
+        "tamanhoBaixado": 830189
+      },
+      {
+        "caminho": "Qt6OpenGL.dll",
+        "sha256": "33acb205ae59c81ce97e89ab3f5734deec3256ae4cba6e20293e1aae59f158da",
+        "tamanho": 593576,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/33acb205ae59c81ce97e89ab3f5734deec3256ae4cba6e20293e1aae59f158da.z",
+        "tamanhoBaixado": 211487
+      },
+      {
+        "caminho": "Qt6Svg.dll",
+        "sha256": "593ed06864d4b1c31394aeb429b2b799c1671c77e1646c6fb56e12e3f767d290",
+        "tamanho": 510120,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/593ed06864d4b1c31394aeb429b2b799c1671c77e1646c6fb56e12e3f767d290.z",
+        "tamanhoBaixado": 209824
+      },
+      {
+        "caminho": "Qt6Widgets.dll",
+        "sha256": "9076b021a060dc8c0ae5a50f3dbf9c23018d7729fe102f7a75adbdf863fa2d0d",
+        "tamanho": 7025320,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/9076b021a060dc8c0ae5a50f3dbf9c23018d7729fe102f7a75adbdf863fa2d0d.z",
+        "tamanhoBaixado": 2974961
+      },
+      {
+        "caminho": "avcodec-61.dll",
+        "sha256": "27faba685f18626fed3be2ca0e2ab24929c54c8660937f57c19c58c9bac6708f",
+        "tamanho": 15967880,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/27faba685f18626fed3be2ca0e2ab24929c54c8660937f57c19c58c9bac6708f.z",
+        "tamanhoBaixado": 7287111
+      },
+      {
+        "caminho": "avformat-61.dll",
+        "sha256": "7b2b537f4e7c0c262249fdc38a3e75ce613514abc9ecfcfe7ccb124f4646a136",
+        "tamanho": 3563144,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/7b2b537f4e7c0c262249fdc38a3e75ce613514abc9ecfcfe7ccb124f4646a136.z",
+        "tamanhoBaixado": 1932217
+      },
+      {
+        "caminho": "avutil-59.dll",
+        "sha256": "815c2cdb658f009d4a9f73bb8a9bc1e9f8e124bb44bb48178dcbf97bc96409fd",
+        "tamanho": 1052808,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/815c2cdb658f009d4a9f73bb8a9bc1e9f8e124bb44bb48178dcbf97bc96409fd.z",
+        "tamanhoBaixado": 404025
+      },
+      {
+        "caminho": "generic/qtuiotouchplugin.dll",
+        "sha256": "8cebbf5de9d64c86d8d5da1f50a2026523c2c8934f37ed24314f9058fc9927de",
+        "tamanho": 97464,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/8cebbf5de9d64c86d8d5da1f50a2026523c2c8934f37ed24314f9058fc9927de.z",
+        "tamanhoBaixado": 45458
+      },
+      {
+        "caminho": "iconengines/qsvgicon.dll",
+        "sha256": "9e0e884abbaf0b0aa81c3b283a5502af03c3f32c11cd30c70dde93223b9d1273",
+        "tamanho": 73400,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/9e0e884abbaf0b0aa81c3b283a5502af03c3f32c11cd30c70dde93223b9d1273.z",
+        "tamanhoBaixado": 33117
+      },
+      {
+        "caminho": "imageformats/qgif.dll",
+        "sha256": "3feb73bf829b33f64d7d7def5433913c0c81370e41adb8adc788a91e62cd2aec",
+        "tamanho": 48824,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/3feb73bf829b33f64d7d7def5433913c0c81370e41adb8adc788a91e62cd2aec.z",
+        "tamanhoBaixado": 25154
+      },
+      {
+        "caminho": "imageformats/qico.dll",
+        "sha256": "4ebcd838e56f9b398f4dfda58e53b16ecc5f290a87871c0ba433fb805d93dc21",
+        "tamanho": 49848,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/4ebcd838e56f9b398f4dfda58e53b16ecc5f290a87871c0ba433fb805d93dc21.z",
+        "tamanhoBaixado": 24884
+      },
+      {
+        "caminho": "imageformats/qjpeg.dll",
+        "sha256": "5b24f1fd458bb66564c7d691d234c497472ab8cd9d9658ebd12af808a14cd51d",
+        "tamanho": 643256,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/5b24f1fd458bb66564c7d691d234c497472ab8cd9d9658ebd12af808a14cd51d.z",
+        "tamanhoBaixado": 258755
+      },
+      {
+        "caminho": "imageformats/qsvg.dll",
+        "sha256": "96ebbfdf42ef1376f1d0e2626691b48629450b03b30e7e98b181531eaf836a50",
+        "tamanho": 40120,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/96ebbfdf42ef1376f1d0e2626691b48629450b03b30e7e98b181531eaf836a50.z",
+        "tamanhoBaixado": 19701
+      },
+      {
+        "caminho": "libgcc_s_seh-1.dll",
+        "sha256": "5e27589147caa6d7a30f4cc058a14c455dc62233901ffff9a1797ede425e9f86",
+        "tamanho": 109056,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/5e27589147caa6d7a30f4cc058a14c455dc62233901ffff9a1797ede425e9f86.z",
+        "tamanhoBaixado": 49837
+      },
+      {
+        "caminho": "libstdc++-6.dll",
+        "sha256": "8013488c5528bad7966ca07f3ea2e7a9b743cacb258fe76b46a326f821cc83b0",
+        "tamanho": 2243072,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/8013488c5528bad7966ca07f3ea2e7a9b743cacb258fe76b46a326f821cc83b0.z",
+        "tamanhoBaixado": 759167
+      },
+      {
+        "caminho": "libwinpthread-1.dll",
+        "sha256": "c7c7dced65fff71c7bb61f80c771c562f533d26d72722d9d6091129a3b03d5ce",
+        "tamanho": 53248,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/c7c7dced65fff71c7bb61f80c771c562f533d26d72722d9d6091129a3b03d5ce.z",
+        "tamanhoBaixado": 24130
+      },
+      {
+        "caminho": "multimedia/ffmpegmediaplugin.dll",
+        "sha256": "fe5d09bdf72f03d05983dab854f3563298fad3ace330f9353e0a5ce46b4a4356",
+        "tamanho": 588984,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/fe5d09bdf72f03d05983dab854f3563298fad3ace330f9353e0a5ce46b4a4356.z",
+        "tamanhoBaixado": 245068
+      },
+      {
+        "caminho": "multimedia/windowsmediaplugin.dll",
+        "sha256": "0c9dc0550fd099aab012f118005762c493b4c4de7485e2a09b4ca8d6b35c2909",
+        "tamanho": 433848,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/0c9dc0550fd099aab012f118005762c493b4c4de7485e2a09b4ca8d6b35c2909.z",
+        "tamanhoBaixado": 192950
+      },
+      {
+        "caminho": "networkinformation/qnetworklistmanager.dll",
+        "sha256": "e57a13f285d4d952b5f136f3a55ea79c0ca10c1f96bb7cacf3a8d49ab55b874e",
+        "tamanho": 100024,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/e57a13f285d4d952b5f136f3a55ea79c0ca10c1f96bb7cacf3a8d49ab55b874e.z",
+        "tamanhoBaixado": 56202
+      },
+      {
+        "caminho": "phonon.dll",
+        "sha256": "ca3dbc01dbc24492717011e80f6a51404ca143ae344ca660971d2c983f1e058d",
+        "tamanho": 52950168,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.1/ca3dbc01dbc24492717011e80f6a51404ca143ae344ca660971d2c983f1e058d.z",
+        "tamanhoBaixado": 18772963
+      },
+      {
+        "caminho": "platforms/qwindows.dll",
+        "sha256": "fef3febe3cf9ff206076dab95f54164c67efcfab318e8018fa0888b61dfb6888",
+        "tamanho": 1102008,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/fef3febe3cf9ff206076dab95f54164c67efcfab318e8018fa0888b61dfb6888.z",
+        "tamanhoBaixado": 456550
+      },
+      {
+        "caminho": "styles/qmodernwindowsstyle.dll",
+        "sha256": "c6c8b32622ed43febffcd3a61fc1ebe7ed443676edec6948d06c29b9b8139186",
+        "tamanho": 240312,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/c6c8b32622ed43febffcd3a61fc1ebe7ed443676edec6948d06c29b9b8139186.z",
+        "tamanhoBaixado": 109884
+      },
+      {
+        "caminho": "swresample-5.dll",
+        "sha256": "0b43070654779371f64cbca0db7e8254ca4634a0994a0f705a60bc3b5fe45f10",
+        "tamanho": 134792,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/0b43070654779371f64cbca0db7e8254ca4634a0994a0f705a60bc3b5fe45f10.z",
+        "tamanhoBaixado": 57928
+      },
+      {
+        "caminho": "swscale-8.dll",
+        "sha256": "e801fdde129d6bcb3d890bdb64ca6eb4a69e8e6d72ccef1efc0034cb4f0fb3e3",
+        "tamanho": 662152,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/e801fdde129d6bcb3d890bdb64ca6eb4a69e8e6d72ccef1efc0034cb4f0fb3e3.z",
+        "tamanhoBaixado": 208971
+      },
+      {
+        "caminho": "tls/qcertonlybackend.dll",
+        "sha256": "2b65fc60dbe119c73804824f9a2b6093cf495aea588654810b4707fd3c40ec89",
+        "tamanho": 103608,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/2b65fc60dbe119c73804824f9a2b6093cf495aea588654810b4707fd3c40ec89.z",
+        "tamanhoBaixado": 47144
+      },
+      {
+        "caminho": "tls/qschannelbackend.dll",
+        "sha256": "c7386dcca3c4277547d878cfa71c07b957a108e3538be07900bf9be18eec89b8",
+        "tamanho": 258232,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/c7386dcca3c4277547d878cfa71c07b957a108e3538be07900bf9be18eec89b8.z",
+        "tamanhoBaixado": 104005
+      }
+    ]
+  },
+  "lancador": {
+    "exe": "DreadblockLauncher.exe",
+    "arquivos": [
+      {
+        "caminho": "DreadblockLauncher.exe",
+        "sha256": "b8c995723a5a867588b83e0eec76e34c0ed18ea6545519b13e6b1b8ab0f07ed0",
+        "tamanho": 367516,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.2/b8c995723a5a867588b83e0eec76e34c0ed18ea6545519b13e6b1b8ab0f07ed0.z",
+        "tamanhoBaixado": 128144
+      },
+      {
+        "caminho": "Qt6Core.dll",
+        "sha256": "06d84a2e85bda1a651c65f7d159b63bee2458a8b50274da52b70c9e3e9188e97",
+        "tamanho": 6986928,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/06d84a2e85bda1a651c65f7d159b63bee2458a8b50274da52b70c9e3e9188e97.z",
+        "tamanhoBaixado": 2823517
+      },
+      {
+        "caminho": "Qt6Gui.dll",
+        "sha256": "ef458a379a4b588fd6042a3bcc7d0b9631352745600ae933a7faec4c851b16bb",
+        "tamanho": 11041960,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/ef458a379a4b588fd6042a3bcc7d0b9631352745600ae933a7faec4c851b16bb.z",
+        "tamanhoBaixado": 4750723
+      },
+      {
+        "caminho": "Qt6Network.dll",
+        "sha256": "3158e8979ce542c84a61257cfe03983144241ab4d11d8099c08db7ecf5cf8b83",
+        "tamanho": 2012840,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/3158e8979ce542c84a61257cfe03983144241ab4d11d8099c08db7ecf5cf8b83.z",
+        "tamanhoBaixado": 830189
+      },
+      {
+        "caminho": "Qt6Svg.dll",
+        "sha256": "593ed06864d4b1c31394aeb429b2b799c1671c77e1646c6fb56e12e3f767d290",
+        "tamanho": 510120,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/593ed06864d4b1c31394aeb429b2b799c1671c77e1646c6fb56e12e3f767d290.z",
+        "tamanhoBaixado": 209824
+      },
+      {
+        "caminho": "Qt6Widgets.dll",
+        "sha256": "9076b021a060dc8c0ae5a50f3dbf9c23018d7729fe102f7a75adbdf863fa2d0d",
+        "tamanho": 7025320,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/9076b021a060dc8c0ae5a50f3dbf9c23018d7729fe102f7a75adbdf863fa2d0d.z",
+        "tamanhoBaixado": 2974961
+      },
+      {
+        "caminho": "generic/qtuiotouchplugin.dll",
+        "sha256": "8cebbf5de9d64c86d8d5da1f50a2026523c2c8934f37ed24314f9058fc9927de",
+        "tamanho": 97464,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/8cebbf5de9d64c86d8d5da1f50a2026523c2c8934f37ed24314f9058fc9927de.z",
+        "tamanhoBaixado": 45458
+      },
+      {
+        "caminho": "iconengines/qsvgicon.dll",
+        "sha256": "9e0e884abbaf0b0aa81c3b283a5502af03c3f32c11cd30c70dde93223b9d1273",
+        "tamanho": 73400,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/9e0e884abbaf0b0aa81c3b283a5502af03c3f32c11cd30c70dde93223b9d1273.z",
+        "tamanhoBaixado": 33117
+      },
+      {
+        "caminho": "imageformats/qgif.dll",
+        "sha256": "3feb73bf829b33f64d7d7def5433913c0c81370e41adb8adc788a91e62cd2aec",
+        "tamanho": 48824,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/3feb73bf829b33f64d7d7def5433913c0c81370e41adb8adc788a91e62cd2aec.z",
+        "tamanhoBaixado": 25154
+      },
+      {
+        "caminho": "imageformats/qico.dll",
+        "sha256": "4ebcd838e56f9b398f4dfda58e53b16ecc5f290a87871c0ba433fb805d93dc21",
+        "tamanho": 49848,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/4ebcd838e56f9b398f4dfda58e53b16ecc5f290a87871c0ba433fb805d93dc21.z",
+        "tamanhoBaixado": 24884
+      },
+      {
+        "caminho": "imageformats/qjpeg.dll",
+        "sha256": "5b24f1fd458bb66564c7d691d234c497472ab8cd9d9658ebd12af808a14cd51d",
+        "tamanho": 643256,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/5b24f1fd458bb66564c7d691d234c497472ab8cd9d9658ebd12af808a14cd51d.z",
+        "tamanhoBaixado": 258755
+      },
+      {
+        "caminho": "imageformats/qsvg.dll",
+        "sha256": "96ebbfdf42ef1376f1d0e2626691b48629450b03b30e7e98b181531eaf836a50",
+        "tamanho": 40120,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/96ebbfdf42ef1376f1d0e2626691b48629450b03b30e7e98b181531eaf836a50.z",
+        "tamanhoBaixado": 19701
+      },
+      {
+        "caminho": "libgcc_s_seh-1.dll",
+        "sha256": "5e27589147caa6d7a30f4cc058a14c455dc62233901ffff9a1797ede425e9f86",
+        "tamanho": 109056,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/5e27589147caa6d7a30f4cc058a14c455dc62233901ffff9a1797ede425e9f86.z",
+        "tamanhoBaixado": 49837
+      },
+      {
+        "caminho": "libstdc++-6.dll",
+        "sha256": "8013488c5528bad7966ca07f3ea2e7a9b743cacb258fe76b46a326f821cc83b0",
+        "tamanho": 2243072,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/8013488c5528bad7966ca07f3ea2e7a9b743cacb258fe76b46a326f821cc83b0.z",
+        "tamanhoBaixado": 759167
+      },
+      {
+        "caminho": "libwinpthread-1.dll",
+        "sha256": "c7c7dced65fff71c7bb61f80c771c562f533d26d72722d9d6091129a3b03d5ce",
+        "tamanho": 53248,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/c7c7dced65fff71c7bb61f80c771c562f533d26d72722d9d6091129a3b03d5ce.z",
+        "tamanhoBaixado": 24130
+      },
+      {
+        "caminho": "networkinformation/qnetworklistmanager.dll",
+        "sha256": "e57a13f285d4d952b5f136f3a55ea79c0ca10c1f96bb7cacf3a8d49ab55b874e",
+        "tamanho": 100024,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/e57a13f285d4d952b5f136f3a55ea79c0ca10c1f96bb7cacf3a8d49ab55b874e.z",
+        "tamanhoBaixado": 56202
+      },
+      {
+        "caminho": "platforms/qwindows.dll",
+        "sha256": "fef3febe3cf9ff206076dab95f54164c67efcfab318e8018fa0888b61dfb6888",
+        "tamanho": 1102008,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/fef3febe3cf9ff206076dab95f54164c67efcfab318e8018fa0888b61dfb6888.z",
+        "tamanhoBaixado": 456550
+      },
+      {
+        "caminho": "styles/qmodernwindowsstyle.dll",
+        "sha256": "c6c8b32622ed43febffcd3a61fc1ebe7ed443676edec6948d06c29b9b8139186",
+        "tamanho": 240312,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/c6c8b32622ed43febffcd3a61fc1ebe7ed443676edec6948d06c29b9b8139186.z",
+        "tamanhoBaixado": 109884
+      },
+      {
+        "caminho": "tls/qcertonlybackend.dll",
+        "sha256": "2b65fc60dbe119c73804824f9a2b6093cf495aea588654810b4707fd3c40ec89",
+        "tamanho": 103608,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/2b65fc60dbe119c73804824f9a2b6093cf495aea588654810b4707fd3c40ec89.z",
+        "tamanhoBaixado": 47144
+      },
+      {
+        "caminho": "tls/qschannelbackend.dll",
+        "sha256": "c7386dcca3c4277547d878cfa71c07b957a108e3538be07900bf9be18eec89b8",
+        "tamanho": 258232,
+        "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.1.0/c7386dcca3c4277547d878cfa71c07b957a108e3538be07900bf9be18eec89b8.z",
+        "tamanhoBaixado": 104005
+      }
+    ]
+  }
+}
