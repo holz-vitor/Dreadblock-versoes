@@ -1,11 +1,11 @@
 {
   "formato": 1,
   "estavel": {
-    "numero": 4,
-    "versao": "0.1.0",
-    "manifesto": "manifestos/4.json",
-    "tag": "v0.1.0",
-    "data": "2026-12-06"
+    "numero": 10,
+    "versao": "0.2.0",
+    "manifesto": "manifestos/10.json",
+    "tag": "v0.2.0",
+    "data": "2026-12-14"
   },
   "teste": {
     "numero": 9,
