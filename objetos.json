@@ -174,5 +174,17 @@
   "0068a541b10c627ea8d271c64a3191b094fd1c4a8dfe6b4bd156e0ec51b9d5e7": {
     "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0/0068a541b10c627ea8d271c64a3191b094fd1c4a8dfe6b4bd156e0ec51b9d5e7.z",
     "tamanhoBaixado": 128136
+  },
+  "1fd26cbfda23d69d7f4196ce9f25fff3bf5676b1af147b60989c95631c252b1b": {
+    "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.4/1fd26cbfda23d69d7f4196ce9f25fff3bf5676b1af147b60989c95631c252b1b.z",
+    "tamanhoBaixado": 4427598
+  },
+  "6e76b36864d22ae83b9a48c6bd8e07196504a85dd72a1d1bb8046cbe4eee50af": {
+    "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.4/6e76b36864d22ae83b9a48c6bd8e07196504a85dd72a1d1bb8046cbe4eee50af.z",
+    "tamanhoBaixado": 834705
+  },
+  "f64916cf634ab630c6d3220c8f9d6bf8c5047dc7c0055f94fc60af7f521747da": {
+    "url": "https://github.com/holz-vitor/Dreadblock-versoes/releases/download/v0.2.0-teste.4/f64916cf634ab630c6d3220c8f9d6bf8c5047dc7c0055f94fc60af7f521747da.z",
+    "tamanhoBaixado": 372266
   }
 }

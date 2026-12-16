@@ -15,7 +15,7 @@ Jogo de terror cooperativo em blocos, para jogar com os amigos. Aqui ficam só a
 
 ## As versões
 - **Estável:** a versão já testada. Agora: versão 0.2.0
-- **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: versão 0.2.0-teste.3
+- **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: versão 0.2.0-teste.4
 
 Versões diferentes não jogam juntas: todo mundo na sala precisa estar na mesma.
 
