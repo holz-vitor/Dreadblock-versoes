@@ -8,10 +8,10 @@
     "data": "2026-12-14"
   },
   "teste": {
-    "numero": 15,
-    "versao": "0.2.0-teste.6",
-    "manifesto": "manifestos/15.json",
-    "tag": "v0.2.0-teste.6",
+    "numero": 16,
+    "versao": "0.2.0-teste.7",
+    "manifesto": "manifestos/16.json",
+    "tag": "v0.2.0-teste.7",
     "data": "2026-12-18"
   }
 }
