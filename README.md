@@ -1,9 +1,6 @@
-<p align="center"><img src="imagens/dreadblock-banner.png" alt="Dreadblock" width="100%"></p>
-
 # Dreadblock: versões prontas
 
-Jogo de terror cooperativo em blocos, para jogar com os amigos. Aqui ficam só as versões prontas do jogo
-(o código fica em outro lugar).
+Aqui ficam só as versões prontas do jogo (o código fica em outro lugar).
 
 ## Como instalar
 1. Baixe o instalador: **[DreadblockSetup.exe](https://github.com/holz-vitor/Dreadblock-versoes/releases/latest/download/DreadblockSetup.exe)**
@@ -15,7 +12,7 @@ Jogo de terror cooperativo em blocos, para jogar com os amigos. Aqui ficam só a
 
 ## As versões
 - **Estável:** a versão já testada. Agora: versão 0.2.0
-- **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: versão 0.2.0-teste.4
+- **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: versão 0.2.0-teste.5
 
 Versões diferentes não jogam juntas: todo mundo na sala precisa estar na mesma.
 
