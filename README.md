@@ -11,7 +11,7 @@ Aqui ficam só as versões prontas do jogo (o código fica em outro lugar).
    avisa quando sai versão nova e atualiza com um clique.
 
 ## As versões
-- **Estável:** a versão já testada. Agora: versão 0.2.0
+- **Estável:** a versão já testada. Agora: versão 0.3.0
 - **Teste:** as novidades ainda em teste (pode ter defeitos). Agora: versão 0.2.0-teste.7
 
 Versões diferentes não jogam juntas: todo mundo na sala precisa estar na mesma.
